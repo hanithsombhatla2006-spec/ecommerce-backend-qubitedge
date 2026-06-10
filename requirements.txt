@@ -1,0 +1,14 @@
+# Requirements
+# This project uses ONLY Python standard library modules.
+# No third-party packages are required.
+#
+# Standard library modules used:
+#   - sqlite3   (database operations)
+#   - datetime  (order timestamps)
+#   - os        (screen clearing, path resolution)
+#   - sys       (application exit, path manipulation)
+#
+# To run the application:
+#   python main.py
+#
+# Python version requirement: >= 3.8
